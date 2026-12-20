@@ -1,4 +1,4 @@
-package com.interview.programs;
+package com.interview.programs.prac;
 
 import java.util.HashMap;
 import java.util.Map;

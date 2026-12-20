@@ -1,4 +1,4 @@
-package com.interview.programs.stream;
+package com.interview.programs.interview;
 
 import java.util.Arrays;
 import java.util.List;

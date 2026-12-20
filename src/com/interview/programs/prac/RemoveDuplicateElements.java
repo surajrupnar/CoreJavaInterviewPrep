@@ -1,4 +1,4 @@
-package com.interview.programs;
+package com.interview.programs.prac;
 
 public class RemoveDuplicateElements {
     public static void main(String[] args) {
